@@ -1,0 +1,14 @@
+{
+  "dwp-now-playing-bar.js": [
+    ["t\\.billboard\\?.*?isOpen===!0", "false"],
+    ["t\\.vto\\?.*?isHidden===!1", "false"],
+    ["\"ad-type-\\$\\{r\\?\"ad\":\"none\\}\"", "\"ad-type-none\""],
+    ["ad_disallow", "\"\""],
+    ["skippableAdDelaySeconds", "0"],
+    ["disallowSkippingNextReasons", "[]"]
+  ],
+  "xpui-routes-episode.js": [
+    ["ad_disallow", "\"\""],
+    ["skippableAdDelaySeconds", "0"]
+  ]
+}
